@@ -1,5 +1,5 @@
-### 最后更新：2016年8月29日
-### 英文原版教程已经完全重写，新教程请参见[这里](https://github.com/majia67/Guide/wiki)。本教程将依据Plailect的[旧版教程](https://github.com/Plailect/Guide_RedNAND/wiki)更新，更新时间不确定。
+### 最后更新：2016年8月31日
+### 英文原版教程已经完全重写，此处将更新新教程。老教程请参见[这里](https://github.com/majia67/3DS-ARM9LoaderHax-Guide-RedNAND/wiki)。
 ### 转载必须遵守[[致谢|Credits]]部分的版权约定。
 
 目前的更新工作由以下合作者共同负责，如果想承包某个板块请邮件联系我，防止重复劳动：
