@@ -1,10 +1,12 @@
-### 最后更新：2016年8月31日
+### 最后更新：2016年9月1日
 ### 英文原版教程已经完全重写，此处将更新新教程。老教程请参见[这里](https://github.com/majia67/3DS-ARM9LoaderHax-Guide-RedNAND/wiki)。
 ### 转载必须遵守[[致谢|Credits]]部分的版权约定。
 
+### 部分页面仍在翻译中，请参考[老教程](https://github.com/majia67/3DS-ARM9LoaderHax-Guide-RedNAND/wiki)，不要参考本教程！
+
 目前的更新工作由以下合作者共同负责，如果想承包某个板块请邮件联系我，防止重复劳动：
 * JiaMa: Home, Get Started, Part I ~ Part V, FAQ, Troubleshooting
-* EasyWorld: Region Changing, OTP Info, Firmware Downgrade, 
+* EasyWorld: Region Changing, OTP Info, Firmware Downgrade, Updating arm9loaderhax
 * MelonGx: 9.2.0 Update（断更）
 
 [Click here to visit the original English version of this tutorial (written by Plailect).](https://github.com/Plailect/Guide/wiki)       
