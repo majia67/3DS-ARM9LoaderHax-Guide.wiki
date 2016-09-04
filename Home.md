@@ -8,7 +8,7 @@
 
 #### 本教程需要*你*帮助做[种](https://github.com/Plailect/Guide/archive/gh-pages.zip) *([rss](https://plailect.github.io/Guide/rss.xml))* ！
 
-#### 想要使用本教程的[种子](https://en.wikipedia.org/wiki/Torrent_file)，你需要一个像是[这样]的bt客户端(https://sourceforge.net/projects/trqtw/)
+#### 想要使用本教程的[种子](https://en.wikipedia.org/wiki/Torrent_file)，你需要一个像是[这样](https://sourceforge.net/projects/trqtw/)的bt客户端
 
 #### 请先阅读完整个教程，然后再开始操作。
 
