@@ -15,7 +15,7 @@
 | 从 | 到 | 无浏览器 | 有浏览器 |
 |:-:|:-:|:-:|:-:|
 | 1.0.0 | 1.1.0 | + [(4.X.X 或者 6.X.X) 卡带升级](Cart-Update) 然后 [Decrypt9 (系统设置)](Decrypt9-(MSET)) | - |
-| 2.1.0 | 2.2.0 | + [(4.X.X 或者 6.X.X) 卡带升级](Cart-Update) 然后 [Decrypt9 (系统设置)](Decrypt9-(MSET)) | + *2.1.0-4:* [9.2.0 ctrtransfer](9.2.0-ctr迁移)<br>**或者**<br> + [(4.X.X to 8.X.X) 卡带升级](Cart-Update) 然后 [Decrypt9 (浏览器)](Decrypt9-(Browser)) |
+| 2.1.0 | 2.2.0 | + [(4.X.X 或者 6.X.X) 卡带升级](Cart-Update) 然后 [Decrypt9 (系统设置)](Decrypt9-(MSET)) | + *2.1.0-4:* [9.2.0 ctr迁移](9.2.0-ctrtransfer)<br>**或者**<br> + [(4.X.X to 8.X.X) 卡带升级](Cart-Update) 然后 [Decrypt9 (浏览器)](Decrypt9-(Browser)) |
 | 3.0.0 | 3.0.0 | + [(4.X.X 或者 6.X.X) 卡带升级](Cart-Update) 然后 [Decrypt9 (系统设置)](Decrypt9-(MSET)) | + [(4.X.X to 8.X.X) 卡带升级](Cart-Update) 然后 [Decrypt9 (浏览器)](Decrypt9-(Browser)) |
 | 4.0.0 | 4.5.0 | + [Decrypt9 (系统设置)](Decrypt9-(MSET)) | + [Decrypt9 (浏览器)](Decrypt9-(Browser)) |
 | 5.0.0 | 5.1.0 | + [(6.X.X) 卡带升级](Cart-Update) 然后 [Decrypt9 (系统设置)](Decrypt9-(MSET)) | + [Decrypt9 (浏览器)](Decrypt9-(Browser)) |
