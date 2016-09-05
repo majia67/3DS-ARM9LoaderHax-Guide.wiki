@@ -49,7 +49,7 @@ This isn't needed yet since 10.7 and 11.0 already use the latest browser version
 
 现在你可以在系统启动时通过按十字下键来进入HBL
 
-### 所有9.2.0以下版本需要进行[9.2.0 降级](9.2.0-Downgrade).
+### 所有9.2.0以上版本需要进行[9.2.0 降级](9.2.0-Downgrade).
 
 ___
 
