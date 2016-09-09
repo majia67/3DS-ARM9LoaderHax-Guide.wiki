@@ -46,7 +46,7 @@
 1. **复制你SD卡上的`/files9/`目录到你电脑上一个安全的地方，并进行多位置备份（比如放到网盘里面）；当你把系统搞挂时，这里面的文件可以将你从所有数据丢失中挽救回来**
 2. 在SD卡创建 `cias` 文件夹，如果已经存在，则不用创建
 3. 删除SD卡的 `3ds` 文件夹，如果存在的话
-4. 解压`starter.zip` 并复制其`starter`文件夹到你SD卡的根目录    
+4. 解压`starter.zip` 并复制`starter`文件夹下的所有内容到你SD卡的根目录    
 5. 确保 `NANDmin.bin` 和 `NANDmin.bin.sha` 在SD卡的 `/files9/` 文件夹下。如果你没有这个备份，继续阅读，在章节 IV 中会告诉你该如何去做。
 6. 从`data_input_v2.zip`压缩包中解压并复制`a9lh`文件夹到SD卡的根目录
 7. 复制arm9loaderhax压缩包中的 `payload_stage1.bin` 和 `payload_stage2.bin` 到你SD卡的 `a9lh` 目录
