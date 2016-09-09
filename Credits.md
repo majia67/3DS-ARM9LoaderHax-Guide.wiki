@@ -1,4 +1,4 @@
-原版致谢：https://github.com/Plailect/Guide/wiki/Credits
+英文原版教程致谢：https://github.com/Plailect/Guide/wiki/Credits     
 旧版教程致谢：https://github.com/majia67/3DS-ARM9LoaderHax-Guide-RedNAND/wiki/Credits
 
 我（JiaMa）发起做了旧版教程的翻译，新版教程目前由EasyWorld负责更新。欢迎各位同行参与翻译和更新。请遵守Wiki开放编辑的规则，在进行修改之前严格核对原英文教程后再做必要的改动。如果发现教程有错误，请及时邮件联系[我](mailto:majiadomain@gmail.com)，我会及时修正。
