@@ -1,14 +1,10 @@
-### 最后更新：2016年9月4日
+### 最后更新：2016年9月9日
 ### 英文原版教程已经完全重写，此处将更新新教程。老教程请参见[这里](https://github.com/majia67/3DS-ARM9LoaderHax-Guide-RedNAND/wiki)。
 ### 转载必须遵守[[致谢|Credits]]部分的版权约定。
 
 目前的更新工作由EasyWorld负责，如果想承包某个板块请邮件联系[我](mailto:majiadomain@gmail.com)，防止重复劳动
 
-[Click here to visit the original English version of this tutorial (written by Plailect).](https://github.com/Plailect/Guide/wiki)       
-
-#### 本教程需要*你*帮助做[种](https://github.com/Plailect/Guide/archive/gh-pages.zip) *([rss](https://plailect.github.io/Guide/rss.xml))* ！
-
-#### 想要使用本教程的[种子](https://en.wikipedia.org/wiki/Torrent_file)，你需要一个像是[这样](https://sourceforge.net/projects/trqtw/)的bt客户端
+[点击此处阅读英文原版教程](https://github.com/Plailect/Guide/wiki)       
 
 #### 请先阅读完整个教程，然后再开始操作。
 
