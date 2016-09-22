@@ -25,9 +25,8 @@
 
 #### 你需要的
 
-* [`Nintendo DS Cart Whitelist - v11264.cia`](https://plailect.github.io/Guide/Nintendo%20DS%20Cart%20Whitelist%20-%20v11264.torrent) ([备用链接](https://mega.nz/#!IxsnkTgT!bJ25Ne23-U5YX02gjQflKXTcKmffLLxuz0r4yQO7lrI)) ([备用链接](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDVTc3cW9QRmIxRDQ))
-* <a href="https://plailect.github.io/Guide/data_input_v2.torrent" target="_blank">data_input_v2.zip</a> ([备用链接](https://mega.nz/#!RwUDVL5T!65gKJHAAVFk3R0jCA7zRFC5q5QTsL5CLoRUoqhET-WI)) ([备用链接](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDaU53U0MtSHlkTDA))
-* <a href="https://plailect.github.io/Guide/aeskeydb.torrent" target="_blank">aeskeydb.bin</a> ([备用链接](https://mega.nz/#!Y5UEyIJb!_FLHUUqjtfLaez8FNEM3tG7NHWrkkwmyj93ZNUeOUxI)) ([备用链接](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDTm5VZW1ZcHZ1NzQ))
+* <a href="https://plailect.github.io/Guide/data_input_v2.torrent" target="_blank">`data_input_v2.zip`</a> ([备用链接1](https://mega.nz/#!RwUDVL5T!65gKJHAAVFk3R0jCA7zRFC5q5QTsL5CLoRUoqhET-WI)) ([备用链接2](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDaU53U0MtSHlkTDA))
+* <a href="https://plailect.github.io/Guide/aeskeydb.torrent" target="_blank">`aeskeydb.bin`</a> ([备用链接1](https://mega.nz/#!gkNADb7S!5SJsgqOUZzRtZ1H8o8tipRQttwq_UNcVxa-hr7CROjM)) ([备用链接2](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDRW9ycGtrbEN6aWc))
 * 最新版的 [arm9loaderhax](https://github.com/AuroraWright/arm9loaderhax/releases/latest) *(noscreeninit版本)*   
 * 最新版的 [Luma3DS](https://github.com/AuroraWright/Luma3DS/releases/latest) *(普通版本, __不用__ "dev"版本)*
 * 最新版的 [SafeA9LHInstaller](https://github.com/AuroraWright/SafeA9LHInstaller/releases/latest)
@@ -43,10 +42,12 @@
 
 ##### 章节 I - 准备工作
 
-1. **复制你SD卡上的`/files9/`目录到你电脑上一个安全的地方，并进行多位置备份（比如放到网盘里面）；当你把系统搞挂时，这里面的文件可以将你从所有数据丢失中挽救回来**
+1. **如果你SD卡上已经存在`/files9/`目录，请复制改文件夹到你电脑上一个安全的地方，并进行多位置备份（比如放到网盘里面）；当你把系统搞挂时，这里面的文件可以将你从所有数据丢失中挽救回来**
 2. 在SD卡创建 `cias` 文件夹，如果已经存在，则不用创建
+4. **如果SD卡根目录下存在`a9lh`文件夹，请删除**
 3. 删除SD卡的 `3ds` 文件夹，如果存在的话
-4. 解压`starter.zip` 并复制`starter`文件夹下的所有内容到你SD卡的根目录    
+4. **解压`starter.zip` 并复制`starter`文件夹下的所有_内容_到你SD卡的根目录(不是starter文件夹)**
+    + 本操作将一个新的`3DS`文件夹替换你刚刚删除的的`3DS`文件夹
 5. 确保 `NANDmin.bin` 和 `NANDmin.bin.sha` 在SD卡的 `/files9/` 文件夹下。如果你没有这个备份，继续阅读，在章节 IV 中会告诉你该如何去做。
 6. 从`data_input_v2.zip`压缩包中解压并复制`a9lh`文件夹到SD卡的根目录
 7. 复制arm9loaderhax压缩包中的 `payload_stage1.bin` 和 `payload_stage2.bin` 到你SD卡的 `a9lh` 目录
@@ -54,7 +55,6 @@
 9. 从hblauncher\_loader压缩包复制 `hblauncher_loader.cia` 到你SD卡的 `/cias/` 目录
 10. 从Luma3DS Updater压缩包复制 `lumaupdater.cia` 到你SD卡 `/cias/` 目录
 11. 从FBI压缩包复制`FBI.cia` 到你SD卡的 `/cias/` 目录
-12. 复制 `Nintendo DS Cart Whitelist - v11264.cia` 到你SD卡的 `/cias/` 目录
 12. 复制Luma3DS压缩包的 `arm9loaderhax.bin` 到你SD卡的根目录
 13. 在你SD卡的根目录创建一个叫 `luma` 的文件夹
 14. 在SD卡的`luma` 文件夹里创建 `payloads` 文件夹
@@ -70,7 +70,7 @@
     + 如果出现花屏，[参见这个问题排查](Troubleshooting#ts_safe_a9lh_screen)
 3. 按（Select）选择Full Install
 4. 安装程序将在你的设备上安装arm9loaderhax（速度很快）
-5. 之后启动进入黑屏或出现提示"An old unsupported NAND has been detected"是正常的（Luma3DS不能加载2.1.0的NAND），继续按照教程
+5. 之后在*新3DS*启动进入黑屏或出现提示"An old unsupported NAND has been detected"是正常的（*新3DS*的Luma3DS不能加载2.1.0的NAND），继续按照教程
 6. 关机，有必要的话长按电源按钮强制关机
 7. 从你SD卡的`/a9lh/`目录将你设备专属的`otp.bin`文件拷贝到你计算机上一个安全的位置，并备份到多个地方（例如在线文件存储），然后重新插入SD卡到你的2.1.0 3DS上
 
@@ -83,40 +83,42 @@
 2. 通过方向键和A键来启用以下设置： 
     + "Autoboot SysNAND"
     + "Use SysNAND FIRM if booting with R (A9LH)"
-    + "Show current NAND in System Settings"
+    + "Show NAND or user string in System Settings"
     + "Show GBA boot screen in patched AGB_FIRM"
 3. 如果你正在使用新3DS，你*还*应该启用如下设置：
     + 移动"New 3DS CPU"设置栏的光标到"Clock+L2(x)"，以提升游戏性能
 4. 按下Start键保存设置并重启
     + 如果卡机，长按电源关机，并继续本教程
-5. 之后启动进入黑屏或出现提示"An old unsupported NAND has been detected"是正常的（Luma3DS不能加载2.1.0的NAND），继续按照教程
+5. 之后在*新3DS*启动进入黑屏或出现提示"An old unsupported NAND has been detected"是正常的（*新3DS*的Luma3DS不能加载2.1.0的NAND），继续按照教程
 
 ##### 章节 IV - 恢复系统
 
 **如果你在看本教程之前已经破解并安装了EmuNAND或RedNAND ，并且想把你原来的EmuNAND或RedNAND移动到新的SysNAND自制固件中，[请参考RedNAND](Move-RedNAND).**
 
-**如果你没有可以使用的NAND备份，请按照[9.2.0 ctrtransfer](9.2.0-ctrtransfer) 的操作指南的第四步**
+**如果你的机器是老3DS并且没有可以使用的NAND备份，你可以直接将你的CFW SysNAND（译者注：装有自制系统的真实系统）使用系统设置直接升级到最新的版本。没错，这很安全。**
+
+**如果你的机器是新3DS _(或者是老3DS但是没法升级)_ 并且没有可以使用的NAND备份，请按照[9.2.0 ctrtransfer](9.2.0-ctrtransfer) 的操作指南的第四步**
 
 1. 按住Start开机进入Hourglass9
 2. 选择 "SysNAND Backup/Restore..."
 3. 选择 "SysNAND Restore (keep a9lh)"
 4. 确认并从`NANDmin.bin`恢复
-5. 回到主菜单，按(Select)弹出你的SD卡，并插入电脑
-6. 定位到你SD卡的`/Nintendo 3DS/(32 字符ID)/(32 字符ID)/extdata/00000000/`目录
+5. 按(Select)弹出你的SD卡，并插入电脑
+6. 定位到你SD卡的`/Nintendo 3DS/(32 字符ID)/(32 字符ID)/extdata/00000000/`目录以删除你Home Menu的extdata
     + 欧版: 删除 `00000098`
     + 日版: 删除 `00000082`
     + 美版: 删除 `0000008f`
     + 神游: 删除 `000000A1`
     + 韩版: 删除 `000000A9`
     + 台版: 删除 `000000B1`
-7. 如果你在第一部分使用了4.0.0 and 4.5.0的NAND，请确保你把`firmware.bin`文件复制到了`/luma/`文件夹下
-    + New 3DS: [`firmware.bin`](https://plailect.github.io/Guide/n3ds_firmware.torrent) ([备用链接](https://mega.nz/#!N1cjRRqI!Et3l_IGe8rjCaBu6IXbfC4WhQkZqTNPMYW7f173mY8E)) ([备用链接](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDN3N4alpDTmFCV00))
+7. 如果你在第一部分使用了4.0.0 and 4.5.0的firmware，请确保你把`firmware.bin`文件复制到了`/luma/`文件夹下
     + Old 3DS: [`firmware.bin`](https://plailect.github.io/Guide/o3ds_firmware.torrent) ([备用链接](https://mega.nz/#!x10nBDYD!1vtMEQw_1R5-1ezzETAqJGoSVXtROldh-809RE9-zR4)) ([备用链接](https://drive.google.com/uc?export=download&id=0BzPfvjeuhqoDeU1NbWtlUURLWGs))
 8. 将SD卡重新插入你的3DS
 9. 你的设备将再次可以启动
     + 如果遇到黑屏, [参见这个问题排查](Troubleshooting#ts_sys_a9lh)
-1. 使用system settings（系统设置）升级你的CFW SysNAND到最新版本（如果不是最新版本的话）
+1. 使用system settings（系统设置）的"Other Settings"（其他设置）升级你的3DS
     + **是的，这很安全，别在Github上面开issues讨论它**
+    + 如果你遇到错误，把你的DNS设置成"auto"（自动）
     + 如果你之前复制过 `firmware.bin` 到 `/luma/` 文件夹，请删除，否则系统无法启动
 
 ##### Section V - 注入 FBI
@@ -126,12 +128,12 @@
 1. 按住（Start）并开机进入Hourglass9
 2. 选择 "SysNAND Backup/Restore"，然后选择"Health&Safety Dump" 选项来导出Health & Safety 到 `hs.app` **(你可以按十字键上下/所有来改名字)**
 3. 按 (Select) 弹出你的SD卡，然后插入你的电脑
-4. 解压Universal Inject Generator，然后复制SD卡的`hs.app`和FBI压缩包的`FBI.cia`到Universal Inject Generator的`input`文件夹
+4. 解压Universal Inject Generator，然后复制SD卡的`/files9/`目录下的`hs.app`和FBI压缩包的`FBI.cia`到Universal Inject Generator的`input`文件夹
 5. 双击 `go.bat` *(或者 用终端执行 `go.sh` 如果你使用Linux，或则双击`Mac_inject_launcher.app`如果你用mac)*
 6. 复制生成的 `FBI_inject_with_banner.app` 到你SD卡的 `/files9/` 目录，然后将SD卡插入你的3DS
 7. 按 (B), 然后选择 "SysNAND Backup/Restore"，然后选择"Health&Safety Inject"选项
 8. 按一下`下`方向键，选择 `FBI_inject_with_banner.app`，然后按 (A) 确认注入
-9. 回到主菜单，按 (Start) 重启
+9. 按 (Start) 重启
 
 ##### 章节 VI - 最终设置
 
@@ -141,8 +143,6 @@
 5. 选择`FBI.cia`文件，按A键安装
 6. 选择`hblauncher_loader.cia`文件，按A键安装
 7. 选择`lumaupdater.cia`文件，按A键安装N
-8. 选择`Nintendo DS Cart Whitelist - v11264.cia`文件，按A键安装
-    + 这个文件特别重要，没有安装这个，一些情况下将无法正常使用DSi/DS
 8. 按home键退出
 9. 运行桌面菜单上的Homebrew Launcher
 10. 选择 "DSP Dump"
@@ -151,6 +151,7 @@
 13. 选择"SysNAND Backup/Restore"，然后选择"Health&Safety Inject"
 14. 选择 `hs.app` (原来那个并不包含FBI)，然后按（A）确认注入
 15. 在主界面按 (Start) 重启!
+16. **如果DSi / DS 功能不能用了(比如DS卡带或者DSiWare无法工作), [参见这个问题排查](Troubleshooting#twl_broken)**
 
 你现在可以使用Luma3DS Updater来更新你的Luma3DS到最新版，只需运行该程序并按下A键。*（这和系统升级不是一回事；它只会下载并解压最新的Luma3DS文件）*
 
@@ -161,19 +162,19 @@
 
 你可以参照[升级arm9loaderhax](Updating-arm9loaderhax/)页面的指南，升级你的arm9loaderhax
 
-如果要使用[NTR CFW](https://github.com/44670/BootNTR/)，从[这里](https://github.com/44670/BootNTR/releases/latest)下载最新版本的压缩包，获取`ntr.bin`文件，将其拷贝到SD卡的根目录，然后从[这里](https://github.com/astronautlevel2/BootNTR/releases/)下载安装`BootNTR.cia`。
+如果要使用[NTR CFW](https://github.com/44670/BootNTR/)，从[这里](https://github.com/44670/BootNTR/releases/latest)获取合适的zip压缩包获取`ntr.bin`文件，并把这个文件复制到你SD卡的根目录下，然后从[这里](https://github.com/astronautlevel2/BootNTR/releases/latest)下载安装`BootNTR.cia`。
 
 保留好你的`NANDmin.bin`文件，以便以后使用Hourglass9恢复NAND救砖。
 
 只要你在其他安全的地方有备份，你就可以从`/files9/`文件夹删除NAND备份文件。
 
-#### 你可以将下图中没有的文件和文件夹从SD卡中删除：
+#### 你可以将下表中没有的文件和文件夹从SD卡中删除：
 
 | **在你SD卡上的文件和文件夹:** |
 |:----------------------------------------------:|
 | `3ds` |
 | `files9` |
-| `hblauncher` |
+| `hblauncherloader` |
 | `luma` |
 | `Nintendo 3DS` |
 | `arm9loaderhax.bin` |
