@@ -8,10 +8,11 @@
 
 对于“5.0.0-0U”这样的版本，你需要定位到“无浏览器”这一列和“从5.0.0到5.1.0”这一行，因为系统版本在那个范围内并且无浏览器 。
 
-**对于所有可以[卡带升级](Cart-Update)到更高版本的按照其所在列进行操作。
+**对于所有可以[卡带升级](Cart-Update)到更高版本的按照其所在列进行操作。**
 
 选择你机器版本和区域对应的方式：
-**都 = 新3DS和老3DS都兼容**    
+
+**全 = 新3DS和老3DS都兼容**    
 **新 = 只能用在新3DS上**    
 **老 = 老3DS和2DS兼容**    
 
@@ -32,9 +33,9 @@
 | 5.0.0 | 5.1.0 | + **所有 - 老:** <br> [(6.X.X) 卡带升级](Cart-Update) 然后 [Decrypt9 (系统设置)](Decrypt9-(MSET)) | + **所有 - 老:** <br> [Decrypt9 (浏览器)](Decrypt9-(Browser)) |
 | 6.0.0 | 6.3.0 | + **所有 - 老:** <br> [Decrypt9 (系统设置)](Decrypt9-(MSET)) | + **所有 - 老:** <br> [Decrypt9 (浏览器)](Decrypt9-(Browser)) |
 | 7.0.0 | 7.2.0 | + **所有 - 老:** <br> [(9.0.0 to 10.7.0) 卡带升级](Cart-Update) | + **所有 - 老:** <br> [Decrypt9 (浏览器)](Decrypt9-(Browser)) |
-| 8.0.0 | 8.1.0 | + **所有 - 都:** <br> [(9.0.0 to 10.7.0) 卡带升级](Cart-Update) <br>**或者**<br>+ **日版 - 新:** [NTR和立体忍者](NTR-and-Cubic-Ninja) | + **所有 - 老:** <br> [Decrypt9 (浏览器)](Decrypt9-(Browser)) |
-| 9.0.0 | 9.2.0 | + **欧 / 日 / 美 - 都:** <br> [Homebrew Launcher (无浏览器)](Homebrew-Launcher-(No-Browser)) | + **欧 / 日 / 美 - 都:** <br> [Homebrew Launcher (浏览器)](Homebrew-Launcher-(Browser)) <br>**或者**<br>+ **所有 - 老:* [Decrypt9 (浏览器)](Decrypt9-(Browser)) |
-| 9.3.0 | 9.5.0 | + **欧 / 日 / 美 - 都:** <br> [Homebrew Launcher (无浏览器)](Homebrew-Launcher-(No-Browser)) 然后 [9.2.0 降级](9.2.0-Downgrade) | + **欧 / 日 / 美 - 都:** <br> [Homebrew Launcher (浏览器)](Homebrew-Launcher-(Browser)) 然后 [9.2.0 降级](9.2.0-Downgrade) |
-| 9.6.0 | 10.7.0 | + **欧 / 日 / 美 - 都:** <br> **韩 - 老:** <br> [Homebrew Launcher (无浏览器)](Homebrew-Launcher-(No-Browser)) 然后 [9.2.0 降级](9.2.0-Downgrade) | + **欧 / 日 / 美 - 都:** <br> **韩 - 老:** <br> [Homebrew Launcher (浏览器)](Homebrew-Launcher-(Browser)) 然后 [9.2.0 降级](9.2.0-Downgrade) |
-| 11.0.0 | 11.0.0 | + **欧 / 日 / 美 - 都:** <br> **韩 - 老:** <br> [系统降级](Firmware-Downgrade/) 然后 [Homebrew Launcher (无浏览器)](Homebrew-Launcher-(No-Browser)) 然后 [9.2.0 降级](9.2.0-Downgrade) | + **欧 / 日 / 美 - 都:** <br> **韩 - 老:** <br> [系统降级](Firmware-Downgrade/) 然后 [Homebrew Launcher (浏览器)](Homebrew-Launcher-(Browser)) 然后 [9.2.0 降级](9.2.0-Downgrade) |
-| 11.1.0 | 11.1.0 | + **欧 / 日 / 美 - 都:** <br> **韩 - 老:** <br> [系统降级](Firmware-Downgrade/) 然后 [Homebrew Launcher (无浏览器)](Homebrew-Launcher-(No-Browser)) 然后 [9.2.0 降级](9.2.0-Downgrade) | + **欧 / 日 / 美 - 都:** <br> **韩 - 老:** <br> [系统降级](Firmware-Downgrade/) 然后 [Homebrew Launcher (无浏览器)](Homebrew-Launcher-(No-Browser)) 然后 [9.2.0 降级](9.2.0-Downgrade) |
+| 8.0.0 | 8.1.0 | + **所有 - 全:** <br> [(9.0.0 to 10.7.0) 卡带升级](Cart-Update) <br>**或者**<br>+ **日版 - 新:** [NTR和立体忍者](NTR-and-Cubic-Ninja) | + **所有 - 老:** <br> [Decrypt9 (浏览器)](Decrypt9-(Browser)) |
+| 9.0.0 | 9.2.0 | + **欧 / 日 / 美 - 全:** <br> [Homebrew Launcher (无浏览器)](Homebrew-Launcher-(No-Browser)) | + **欧 / 日 / 美 - 全:** <br> [Homebrew Launcher (浏览器)](Homebrew-Launcher-(Browser)) <br>**或者**<br>+ **所有 - 老:* [Decrypt9 (浏览器)](Decrypt9-(Browser)) |
+| 9.3.0 | 9.5.0 | + **欧 / 日 / 美 - 全:** <br> [Homebrew Launcher (无浏览器)](Homebrew-Launcher-(No-Browser)) 然后 [9.2.0 降级](9.2.0-Downgrade) | + **欧 / 日 / 美 - 全:** <br> [Homebrew Launcher (浏览器)](Homebrew-Launcher-(Browser)) 然后 [9.2.0 降级](9.2.0-Downgrade) |
+| 9.6.0 | 10.7.0 | + **欧 / 日 / 美 - 全:** <br> **韩 - 老:** <br> [Homebrew Launcher (无浏览器)](Homebrew-Launcher-(No-Browser)) 然后 [9.2.0 降级](9.2.0-Downgrade) | + **欧 / 日 / 美 - 全:** <br> **韩 - 老:** <br> [Homebrew Launcher (浏览器)](Homebrew-Launcher-(Browser)) 然后 [9.2.0 降级](9.2.0-Downgrade) |
+| 11.0.0 | 11.0.0 | + **欧 / 日 / 美 - 全:** <br> **韩 - 老:** <br> [系统降级](Firmware-Downgrade/) 然后 [Homebrew Launcher (无浏览器)](Homebrew-Launcher-(No-Browser)) 然后 [9.2.0 降级](9.2.0-Downgrade) | + **欧 / 日 / 美 - 全:** <br> **韩 - 老:** <br> [系统降级](Firmware-Downgrade/) 然后 [Homebrew Launcher (浏览器)](Homebrew-Launcher-(Browser)) 然后 [9.2.0 降级](9.2.0-Downgrade) |
+| 11.1.0 | 11.1.0 | + **欧 / 日 / 美 - 全:** <br> **韩 - 老:** <br> [系统降级](Firmware-Downgrade/) 然后 [Homebrew Launcher (无浏览器)](Homebrew-Launcher-(No-Browser)) 然后 [9.2.0 降级](9.2.0-Downgrade) | + **欧 / 日 / 美 - 全:** <br> **韩 - 老:** <br> [系统降级](Firmware-Downgrade/) 然后 [Homebrew Launcher (无浏览器)](Homebrew-Launcher-(No-Browser)) 然后 [9.2.0 降级](9.2.0-Downgrade) |
