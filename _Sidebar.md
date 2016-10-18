@@ -7,12 +7,12 @@
 [设备信息](Device-Info)    
 
 
-[第一部分 - Decrypt9](Part-1-(Decrypt9))      
-[第二部分 - 2.1.0 ctr迁移](Part-2-(2.1.0-ctrtransfer))    
-[第三部分 - arm9loaderhax](Part-3-(arm9loaderhax))     
+[第一部分 - ARM9](Part-1-(ARM9))      
+[第二部分 - 2.1.0](Part-2-(2.1.0))    
+[第三部分 - A9LH](Part-3-(A9LH))     
 
-[区域变更](Region-Changing)     
-[升级arm9loaderhax](Updating-arm9loaderhax/)    
+[升级A9LH](Updating-A9LH)   
+[区域变更](Region-Changing)      
 
 [打赏](Donations)    
 [致谢](Credits)    
