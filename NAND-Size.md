@@ -8,7 +8,7 @@
 
 注意*最小大小*的NAND是为了节省空间的最小可能的文件大小。它可能与你机器上其他NAND的备份大小不一致。但这并没有关系，只需要保证它与本页面的大小相匹配。
 
-**https://github.com/majia67/3DS-ARM9LoaderHax-Guide/wiki/FAQ#faq_rednand**
+**FAQ#faq_RedNAND**
 
 ## 2DS:    
 
@@ -40,5 +40,5 @@
     + Samsung NAND:    
       1.300.234.240 bytes = 1.21GiB    
 
-    + 未知 NAND:
+    + Samsung NAND:
       1.954.545.664 bytes = 1.82 GiB
