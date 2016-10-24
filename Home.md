@@ -1,8 +1,9 @@
-### 最后更新：2016年10月17日
-### 英文原版教程已经完全重写，此处将更新新教程。老教程请参见[这里](https://github.com/majia67/3DS-ARM9LoaderHax-Guide-RedNAND/wiki)。
+### 最后更新：2016年10月24日
+### 最近英文教程又发生大的改动，建议耐心等待本教程翻译完毕后再跟着操作，或者跟着原版教程做。
+### 老教程（RedNAND破解法）请参见[这里](https://github.com/majia67/3DS-ARM9LoaderHax-Guide-RedNAND/wiki)。
 ### 转载必须遵守[[致谢|Credits]]部分的版权约定。
 
-目前的更新工作由EasyWorld负责，如果想承包某个板块请邮件联系我(邮件地址参见我的github主页)，防止重复劳动。
+目前的更新工作由EasyWorld和我负责，如果想承包某个板块请邮件联系我(邮件地址参见我的github主页)，防止重复劳动。
 
 [点击此处阅读英文原版教程](https://github.com/Plailect/Guide/wiki)       
 
