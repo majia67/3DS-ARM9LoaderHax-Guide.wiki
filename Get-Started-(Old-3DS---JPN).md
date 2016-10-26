@@ -22,6 +22,6 @@
 | 6.0.0 | 6.3.0 | [Decrypt9 (系统设置)](Decrypt9-(MSET)) | [Decrypt9 (浏览器)](Decrypt9-(Browser)) |
 | 7.0.0 | 8.1.0 | [卡带升级](Cart-Update) | [Decrypt9 (浏览器)](Decrypt9-(Browser)) |
 | 9.0.0 | 9.2.0 | [Homebrew Launcher (无浏览器)](Homebrew-Launcher-(No-Browser)) | [Decrypt9 (浏览器)](Decrypt9-(Browser)) |
-| 9.3.0 | 10.6.0 | [Homebrew Launcher (无浏览器)](Homebrew-Launcher-(No-Browser)) | [Homebrew Launcher (Browser)](Homebrew-Launcher-(Browser)) |
+| 9.3.0 | 10.6.0 | [Homebrew Launcher (无浏览器)](Homebrew-Launcher-(No-Browser)) | [Homebrew Launcher (浏览器)](Homebrew-Launcher-(Browser)) |
 | 10.7.0 | 10.7.0 | [Homebrew Launcher (无浏览器)](Homebrew-Launcher-(No-Browser))| [Homebrew Launcher (无浏览器)](Homebrew-Launcher-(No-Browser))|
 | 11.0.0 | 11.2.0 | [固件降级](Firmware-Downgrade/) | [固件降级](Firmware-Downgrade/) |
