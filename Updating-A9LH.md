@@ -23,6 +23,7 @@ arm9loaderhax的安装实际上就是把一些payload文件安装到了你设备
 **对于下面的所有操作，覆盖所有SD卡中已经存在的文件**
 
 1. 删除你SD卡根目录下的`aeskeydb.bin`文件
+4. 如果在你SD卡的根目录下存在`a9lh`目录，请删除
 2. 将 `aeskeydb.bin` 复制到SD卡的根目录下
 3. 将Hourglass9 zip下的`Hourglass9.bin`解压到SD卡 `/luma/payloads` 目录下，并把 `Hourglass9.bin` 重命名为 `start_Hourglass9.bin`
 5. 将SafeA9LHInstaller zip中的 `arm9loaderhax.bin` 解压到SD卡 `/luma/payloads` 目录下
